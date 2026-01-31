@@ -9,6 +9,11 @@ public class SpringBootConsoleApplication implements CommandLineRunner {
     }
 
     @Override
-    public void run(String... args) {
+    public void run(String... args) throws InterruptedException {
+        OnDemandTaskScheduledExample onDemandTaskScheduledExample = new OnDemandTaskScheduledExample();
+        IntervalTaskExample intervalTaskExample = new IntervalTaskExample();
+
+        intervalTaskExample.run();
+        onDemandTaskScheduledExample.run();
     }
 }
